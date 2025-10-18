@@ -144,6 +144,4 @@ This is ready to be integrated with a **Flask**, **FastAPI**, or **Streamlit** f
 This project is maintained by the Villam Hub team.
 
 ## References
-
-* HIV Chatbot Project Example: http://github.com/ajisco/DSA_HIV
 * YouTube Gemini + LangChain Tutorial: https://youtu.be/DFjuV2YBoe4?si=2ND-frk2_Wjfv9FF
