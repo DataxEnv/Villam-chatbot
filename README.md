@@ -1,4 +1,4 @@
-# 🌿 Vchat – AI Chatbot for Villam Hub
+# Vchat – AI Chatbot for Villam Hub
 
 Vchat is the AI-powered assistant built for **Villam Hub**, a platform focused on sustainable agriculture and tree planting.  
 
