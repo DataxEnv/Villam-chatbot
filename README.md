@@ -10,7 +10,7 @@ The chatbot:
 * Uses AI model (Google's Gemini 2.0 Flash) to understand the question and the retrieved information.
 * Generates a concise and helpful answer.
 
-GitHub repository: https://github.com/olamide-analyst/Villam-chatbot
+GitHub repository: https://github.com/DataxEnv/V-chat-sustainability-chatbot
 
  ## Features 
 * AI-Powered Responses: uses Google's Gemini 2.0 Flash model for intelligent answers.
