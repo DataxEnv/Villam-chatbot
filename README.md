@@ -1,8 +1,7 @@
-# Vchat – AI Chatbot for Villam Hub
+# V-Chat: AI Chatbot for Sustainability Platform
+V-Chat is an AI-powered conversational agent developed for integration into a sustainability-focused web platform. The chatbot is designed to support user interaction within the agriculture and environmental sustainability domain. It is built to provide contextual assistance, information retrieval, and guidance for platform users.
 
-Vchat is the AI-powered assistant built for **Villam Hub**, a platform focused on sustainable agriculture and tree planting.  
-
-This project uses **LangChain**, **Pinecone**, and **Gemini 2.0 Flash** to deliver relevant answers based only on Villam Hub’s verified data.
+This project uses **LangChain**, **Pinecone**, and **Gemini 2.0 Flash** to deliver relevant answers based only on the platform's verified data.
 
 The chatbot:
 
@@ -25,13 +24,11 @@ GitHub repository: https://github.com/olamide-analyst/Villam-chatbot
 * Google Generative AI (Gemini 2.0 Flash): The LLM used for understanding and generating text.
 * GoogleGenerativeAIEmbeddings: For converting text into numerical representations (embeddings) that AI can understand.
 * Pinecone: A vector database used to store and efficiently search through the embeddings of our knowledge base.
-* CSVLoader: To load and read text from CSV files.
 * Dotenv: To manage sensitive information like API keys.
 
 ## Purpose
 
-This repo contains the **backend logic** and **testing environment** for VillamBot. It is meant for:
-- Internal team members 
+This repo contains the **backend logic** and **testing environment** for V-Chat. It is meant for the **Internal team members.**
 
 ## Project Structure
 
